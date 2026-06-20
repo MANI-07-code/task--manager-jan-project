@@ -1,7 +1,8 @@
 package com.mani.taskmanager.model;
 
 import jakarta.persistence.*;
-        import lombok.Data;
+import lombok.Data;
+import java.time.LocalDate;
 
 @Entity
 @Data
@@ -12,4 +13,7 @@ public class Task {
     private Long id;
 
     private String title;
+    private String description;
+    private LocalDate dueDate;
+
 }
